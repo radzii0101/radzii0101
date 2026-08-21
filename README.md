@@ -1,7 +1,17 @@
-## Hey! 👋
-I’m Vlady — a frontend & full-stack developer who genuinely loves building great web experiences
-I turn ideas into fast, beautiful, and scalable web apps using React, Next.js, and Vue.js. I enjoy working on projects where clean code, good design, and performance all matter — dashboards, marketplaces, and data-heavy platforms are my happy place 😄
-I’m also a big fan of smart automation and AI-powered workflows 🤖✨ Connecting CRMs, APIs, and payment systems so businesses can grow faster (and earn more 💰) is something I truly enjoy. Watching code directly improve real results is incredibly rewarding.
-I care about details, smooth UX, and writing code that other developers actually enjoy reading. Clear communication, positive energy, and long-term collaboration are very important to me 🤝
-If you’re looking for someone who brings skill, passion, and good vibes to a project — welcome, you’re in the right place 
-⭐
+### Hey, I'm Vlady 👋
+I'm a Senior Full-Stack Software Engineer focused on building scalable, production-ready applications, cloud platforms, and AI-powered products.
+
+I work across the modern web stack — React, Next.js, TypeScript, Node.js, Python, and FastAPI — creating high-performance applications with clean architecture, reliable APIs, and excellent user experiences.
+My experience includes SaaS platforms, marketplaces, enterprise systems, distributed backend services, and data-driven applications. I enjoy solving complex engineering problems: designing APIs, optimizing databases, building scalable cloud infrastructure, and turning business requirements into maintainable software.
+
+I'm especially interested in AI engineering and intelligent automation — integrating LLMs, AI agents, RAG systems, and workflow automation to create smarter products and improve business processes.
+
+Tech I enjoy working with:
+- Frontend: React, Next.js, TypeScript, Vue.js, Tailwind CSS
+- Backend: FastAPI, Node.js, NestJS, .NET, Java/Spring Boot
+- Data: PostgreSQL, SQL Server, Redis, MongoDB
+- Cloud: AWS, Azure, Vercel, Docker, Kubernetes, Terraform
+- AI: OpenAI APIs, LLM integrations, RAG, AI workflows, automation platforms
+
+Always learning, experimenting, and building 
+
